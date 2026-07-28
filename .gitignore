@@ -1,0 +1,101 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# ===========================
+# Flask
+# ===========================
+instance/
+.webassets-cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Flask session files
+flask_session/
+
+# ===========================
+# Database
+# ===========================
+*.db
+*.sqlite
+*.sqlite3
+
+# Alembic (optional)
+# Uncomment if you do NOT want to track migration files
+# migrations/
+
+# ===========================
+# Logs
+# ===========================
+*.log
+logs/
+
+# ===========================
+# Testing
+# ===========================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ===========================
+# Type checking
+# ===========================
+.mypy_cache/
+.pyre/
+.pytype/
+
+# ===========================
+# Linting
+# ===========================
+.ruff_cache/
+
+# ===========================
+# Build / Packaging
+# ===========================
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ===========================
+# Jupyter
+# ===========================
+.ipynb_checkpoints/
+
+# ===========================
+# VS Code
+# ===========================
+.vscode/
+
+# If you want to share workspace settings with teammates,
+# replace the line above with:
+# .vscode/*
+# !.vscode/settings.json
+# !.vscode/extensions.json
+
+# ===========================
+# OS Files
+# ===========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Temporary files
+# ===========================
+*.tmp
+*.temp
