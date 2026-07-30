@@ -93,9 +93,4 @@ reference is stripped out before it ever reaches the database layer.
   (`Todo.ALLOWED_COLUMNS`) before use.
 - Credentials live in `.env`, which is not committed to version control.
 
-## Extending to a different table
 
-Swap out `models.py` for your own table's columns, update
-`Todo.ALLOWED_COLUMNS`, adjust the field list in `llm_agent.py`'s system
-instructions, and the rest of the pipeline (Flask routes, CRUD execution,
-frontend) works unchanged.
